@@ -23,6 +23,7 @@ Run from the source directory in a fresh environment with Git available for the 
 
 ```sh
 python -m pip install build ".[test,export]"
+python -c "import pathlib; pathlib.Path('.test-tmp').mkdir(exist_ok=True)"
 python -m pytest -p no:cacheprovider --basetemp .test-tmp/release-check
 python tools/release_check.py --report dist/public-files.json --zip dist/S5P-GRiTS-source.zip
 python -m build

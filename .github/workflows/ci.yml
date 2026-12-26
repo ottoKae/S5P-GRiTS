@@ -28,6 +28,7 @@ jobs:
       - run: python -m build dist/stage/S5P-GRiTS --outdir dist
       - run: python -c "from pathlib import Path; import subprocess,sys; w,=Path('dist').glob('*.whl'); subprocess.check_call([sys.executable,'-m','pip','install',str(w)+'[test,export]'])"
       - run: python -m pip check
+      - run: python -c "import pathlib; pathlib.Path('.test-tmp').mkdir(exist_ok=True)"
       - run: python -I -m pytest --import-mode=importlib -p no:cacheprovider --basetemp .test-tmp/ci dist/stage/S5P-GRiTS/tests
       - run: python -I dist/stage/S5P-GRiTS/examples/offline.py --out dist/demo
       - run: s5p-grits validate --all-bands --catalog dist/demo/synthetic/catalog.parquet
