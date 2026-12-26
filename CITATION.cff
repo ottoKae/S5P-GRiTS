@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the software and the Sentinel-5P collections you used separately."
+title: "S5P-GRiTS"
+type: software
+authors:
+  - name: "ottoKae"
+version: "0.1.0rc6"
+repository-code: "https://github.com/ottoKae/S5P-GRiTS"
+license: MIT
+keywords:
+  - Sentinel-5P
+  - TROPOMI
+  - time series
+  - data cube

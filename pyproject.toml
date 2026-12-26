@@ -1,0 +1,120 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "s5p-grits"
+version = "0.1.0rc6"
+description = "Build and query local Sentinel-5P Level 3 time series cubes with Zarr and Parquet"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "ottoKae" }]
+keywords = ["sentinel-5p", "tropomi", "earth-engine", "zarr", "data-cube"]
+dependencies = [
+  "earthengine-api>=1.5",
+  "numpy>=1.26",
+  "pandas>=2.2",
+  "pyarrow>=16",
+  "geopandas>=1.0",
+  "shapely>=2.0",
+  "pyproj>=3.6",
+  "zarr>=3.1,<4",
+  "matplotlib>=3.8",
+  "psutil>=5.9",
+  "xarray>=2025.1",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+export = ["rasterio>=1.4"]
+notebooks = ["nbclient>=0.10", "nbformat>=5.10", "ipykernel>=6.29"]
+video = ["imageio-ffmpeg>=0.5"]
+
+[project.scripts]
+s5p-grits = "s5p_grits.cli:main"
+
+[tool.hatch.build.targets.wheel]
+only-include = [
+  "s5p_grits/__init__.py",
+  "s5p_grits/auth.py",
+  "s5p_grits/catalog.py",
+  "s5p_grits/cli.py",
+  "s5p_grits/gee.py",
+  "s5p_grits/grid.py",
+  "s5p_grits/inventory.py",
+  "s5p_grits/ledger.py",
+  "s5p_grits/production.py",
+  "s5p_grits/products.py",
+  "s5p_grits/query.py",
+  "s5p_grits/resources.py",
+  "s5p_grits/retry.py",
+  "s5p_grits/store.py",
+  "s5p_grits/visualize.py",
+]
+
+[tool.hatch.build.targets.sdist]
+only-include = [
+  ".github/ISSUE_TEMPLATE/bug_report.md",
+  ".github/ISSUE_TEMPLATE/feature_request.md",
+  ".github/pull_request_template.md",
+  ".github/workflows/ci.yml",
+  ".gitignore",
+  "CHANGELOG.md",
+  "CITATION.cff",
+  "CONTRIBUTING.md",
+  "DATA_ACCESS.md",
+  "LICENSE",
+  "README.md",
+  "README.zh-CN.md",
+  "SECURITY.md",
+  "assets/launch-sites-demo.png",
+  "assets/launch-sites-demo.en.png",
+  "assets/logo.svg",
+  "docs/data_contract.md",
+  "docs/metadata.md",
+  "docs/products.md",
+  "docs/release.md",
+  "docs/time_series.md",
+  "examples/city_series.py",
+  "examples/offline.py",
+  "notebooks/01_quickstart.ipynb",
+  "notebooks/02_download_build.ipynb",
+  "notebooks/03_point.ipynb",
+  "notebooks/04_region.ipynb",
+  "notebooks/05_spatial.ipynb",
+  "notebooks/06_multi_product.ipynb",
+  "pyproject.toml",
+  "s5p_grits/__init__.py",
+  "s5p_grits/auth.py",
+  "s5p_grits/catalog.py",
+  "s5p_grits/cli.py",
+  "s5p_grits/gee.py",
+  "s5p_grits/grid.py",
+  "s5p_grits/inventory.py",
+  "s5p_grits/ledger.py",
+  "s5p_grits/production.py",
+  "s5p_grits/products.py",
+  "s5p_grits/query.py",
+  "s5p_grits/resources.py",
+  "s5p_grits/retry.py",
+  "s5p_grits/store.py",
+  "s5p_grits/visualize.py",
+  "tests/test_cli.py",
+  "tests/test_gee_conversion.py",
+  "tests/test_grid.py",
+  "tests/test_inventory.py",
+  "tests/test_ledger.py",
+  "tests/test_production.py",
+  "tests/test_products.py",
+  "tests/test_query.py",
+  "tests/test_release.py",
+  "tests/test_retry_resources.py",
+  "tests/test_store.py",
+  "tools/release_check.py",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
