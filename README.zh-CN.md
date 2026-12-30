@@ -4,7 +4,7 @@
 
 **将 Sentinel-5P 三级观测构建成本地时空数据立方体。**
 
-[English](README.md) · [数据获取](DATA_ACCESS.md)
+[English](README.md) · [数据获取](DATA_ACCESS.md) · [GRiTS Data Cubes](https://github.com/ottoKae/GRiTS-Resolver/blob/main/README.zh-CN.md)
 
 选择空间网格和日期，核对任务清单后下载。Zarr v3 保存观测数组和逐波段有效掩膜，Parquet 目录记录来源、轨道、起始时间和存储位置。建库后可离线取点、选区、提取时间序列，或导出 CSV 和 GeoTIFF。
 
