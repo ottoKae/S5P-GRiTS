@@ -4,7 +4,7 @@
 
 **Build local time series cubes from Sentinel-5P Level 3 observations.**
 
-[简体中文](README.zh-CN.md) · [Data access](DATA_ACCESS.md) · [GRiTS Data Cubes](https://github.com/ottoKae/GRiTS-Resolver) · [Noncommercial use](LICENSE)
+[简体中文](README.zh-CN.md) · [Data access](DATA_ACCESS.md) · [GRiTS Agent](https://github.com/ottoKae/GRiTS_Data_Cubes_Agent) · [Noncommercial use](LICENSE)
 
 Choose a grid and time span, inspect the download plan, then store observations as **Zarr v3** arrays with a **Parquet** catalog. Once stored, you can query pixels and regions offline and export CSV or GeoTIFF files. Each observation keeps the Earth Engine asset ID, orbit, start time and per-band validity masks.
 
