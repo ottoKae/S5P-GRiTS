@@ -4,9 +4,9 @@ title: "S5P-GRiTS"
 type: software
 authors:
   - name: "ottoKae"
-version: "0.1.0rc6"
+version: "0.1.0rc7"
 repository-code: "https://github.com/ottoKae/S5P-GRiTS"
-license: MIT
+license-url: "https://github.com/ottoKae/S5P-GRiTS/blob/main/LICENSE"
 keywords:
   - Sentinel-5P
   - TROPOMI

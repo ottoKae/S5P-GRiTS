@@ -4,7 +4,7 @@
 
 **Build local time series cubes from Sentinel-5P Level 3 observations.**
 
-[简体中文](README.zh-CN.md) · [Data access](DATA_ACCESS.md) · [GRiTS Data Cubes](https://github.com/ottoKae/GRiTS-Resolver)
+[简体中文](README.zh-CN.md) · [Data access](DATA_ACCESS.md) · [GRiTS Data Cubes](https://github.com/ottoKae/GRiTS-Resolver) · [Noncommercial use](LICENSE)
 
 Choose a grid and time span, inspect the download plan, then store observations as **Zarr v3** arrays with a **Parquet** catalog. Once stored, you can query pixels and regions offline and export CSV or GeoTIFF files. Each observation keeps the Earth Engine asset ID, orbit, start time and per-band validity masks.
 
@@ -102,4 +102,8 @@ For each overpass, the viewer takes the median absorbing aerosol index (AER_AI, 
 
 Install `.[notebooks,export]` for the six offline notebooks in a Jupyter environment. Start with [building a demo](notebooks/01_quickstart.ipynb), [planning a download](notebooks/02_download_build.ipynb), [points](notebooks/03_point.ipynb), [regions](notebooks/04_region.ipynb), [maps](notebooks/05_spatial.ipynb) or [multiple products](notebooks/06_multi_product.ipynb).
 
-Read [CONTRIBUTING](CONTRIBUTING.md) and [SECURITY](SECURITY.md) before reporting a problem. Cite the software using [CITATION.cff](CITATION.cff) and cite the collections separately. The [MIT license](LICENSE) covers the software. [Data and service terms](DATA_ACCESS.md) apply independently.
+Read [CONTRIBUTING](CONTRIBUTING.md) and [SECURITY](SECURITY.md) before reporting a problem. Cite the software using [CITATION.cff](CITATION.cff) and cite the collections separately. [Data and service terms](DATA_ACCESS.md) apply independently.
+
+## Software license
+
+**[GRiTS Noncommercial Software License 1.0](LICENSE)**　Starting with `0.1.0rc7`, project-owned code is free for noncommercial research, teaching and personal projects. **Commercial use and paid delivery are prohibited**, including paid client work by universities, internal business use and paid APIs. Earlier versions and third-party materials retain their original terms.
