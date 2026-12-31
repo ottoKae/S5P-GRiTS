@@ -4,7 +4,7 @@
 
 **将 Sentinel-5P 三级观测构建成本地时空数据立方体。**
 
-[English](README.md) · [数据获取](DATA_ACCESS.md) · [GRiTS Data Cubes](https://github.com/ottoKae/GRiTS-Resolver/blob/main/README.zh-CN.md)
+[English](README.md) · [数据获取](DATA_ACCESS.md) · [GRiTS Data Cubes](https://github.com/ottoKae/GRiTS-Resolver/blob/main/README.zh-CN.md) · [非商业许可](LICENSE)
 
 选择空间网格和日期，核对任务清单后下载。Zarr v3 保存观测数组和逐波段有效掩膜，Parquet 目录记录来源、轨道、起始时间和存储位置。建库后可离线取点、选区、提取时间序列，或导出 CSV 和 GeoTIFF。
 
@@ -100,4 +100,8 @@ write_geotiff(ds, "demo/first.tif", index=0)
 
 安装 `.[notebooks,export]` 后可在 Jupyter 环境中依次学习[快速入门](notebooks/01_quickstart.ipynb)、[下载建库](notebooks/02_download_build.ipynb)、[点与邻域](notebooks/03_point.ipynb)、[区域统计](notebooks/04_region.ipynb)、[空间制图](notebooks/05_spatial.ipynb)和[多产品查询](notebooks/06_multi_product.ipynb)。
 
-提交反馈前请阅读[贡献指南](CONTRIBUTING.md)与[安全说明](SECURITY.md)。自有代码采用 [MIT 许可](LICENSE)，软件引用见 [CITATION.cff](CITATION.cff)。数据和服务适用[各自的使用条款](DATA_ACCESS.md)，引用时请单独注明数据来源和年份。
+提交反馈前请阅读[贡献指南](CONTRIBUTING.md)与[安全说明](SECURITY.md)。软件引用见 [CITATION.cff](CITATION.cff)。数据和服务适用[各自的使用条款](DATA_ACCESS.md)，引用时请单独注明数据来源和年份。
+
+## 软件许可
+
+**[GRiTS 非商业软件许可 1.0](LICENSE)**　自有代码从本版（`0.1.0rc7`）起免费用于非商业科研、教学和个人项目。**禁止商用及有偿交付**，包括高校承接的有偿委托项目、企业内部商业运营和收费 API。旧版及第三方材料保留原有条款。

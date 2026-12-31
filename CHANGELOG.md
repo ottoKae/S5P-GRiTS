@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Apply the [GRiTS Noncommercial Software License 1.0](LICENSE) to project-owned
+  code starting with `0.1.0rc7`. Commercial use and paid delivery are
+  prohibited. Prior grants and third-party terms remain in force.
+
 ## 0.1.0rc6
 
 First public prerelease. The earlier release candidates were internal builds.

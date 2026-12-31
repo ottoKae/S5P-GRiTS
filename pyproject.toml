@@ -4,11 +4,11 @@ build-backend = "hatchling.build"
 
 [project]
 name = "s5p-grits"
-version = "0.1.0rc6"
+version = "0.1.0rc7"
 description = "Build and query local Sentinel-5P Level 3 time series cubes with Zarr and Parquet"
 readme = "README.md"
 requires-python = ">=3.11"
-license = "MIT"
+license = "LicenseRef-GRiTS-Noncommercial-1.0"
 license-files = ["LICENSE"]
 authors = [{ name = "ottoKae" }]
 keywords = ["sentinel-5p", "tropomi", "earth-engine", "zarr", "data-cube"]
